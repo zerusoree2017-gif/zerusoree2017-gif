@@ -84,6 +84,6 @@ Feel free to explore my repositories and connect with me.
 - **Upwork:** [Hire Me on Upwork](https://www.upwork.com/freelancers/~010472b5935fc59690)
 - **Fiverr:** [View My Fiverr Profile](https://www.fiverr.com/zerihunabera413)
 - **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/zerihun-abera13)
-- **Email:** zerihun.abera@gmail.com
+- **Email:** zerusoree2017@gmail.com
 
 **Have a project in mind? Let's connect and turn your business challenges into practical solutions.**
